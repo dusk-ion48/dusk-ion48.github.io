@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角妈妈计划今日更新_每日计划记录_海角妈妈成长社区</title>
+<meta name="description" content="海角妈妈计划今日更新页面汇总每日计划记录、成长任务与社区动态，提供计划自检清单、示例安排与常见问题解答，帮助妈妈们稳定推进每日小目标。">
+<meta name="keywords" content="海角妈妈计划今日更新,海角妈妈计划,每日计划记录,妈妈成长社区">
+<meta name="theme-color" content="#1f4f4a">
+<link rel="canonical" href="https://haijiaomama.example.com/">
+<meta property="og:title" content="海角妈妈计划今日更新_每日计划记录_海角妈妈成长社区">
+<meta property="og:description" content="海角妈妈计划今日更新页面汇总每日计划记录、成长任务与社区动态。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角妈妈计划",
+  "alternateName": "海角妈妈计划今日更新",
+  "url": "https://haijiaomama.example.com/",
+  "description": "海角妈妈计划每日更新记录与成长社区，汇总每日计划、任务清单与阶段复盘。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "海角妈妈计划",
+    "url": "https://haijiaomama.example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://haijiaomama.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4f4a;
+  --brand-2:#2f7d74;
+  --brand-3:#8fc7bd;
+  --accent:#e08c5a;
+  --accent-soft:#f6ddc9;
+  --ink:#1b2422;
+  --ink-2:#3d4a47;
+  --muted:#6c7b78;
+  --line:#dbe6e3;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 26px rgba(31,79,74,.10);
+  --shadow-sm:0 4px 12px rgba(31,79,74,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);
+  border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a[aria-current="true"]{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 88% -12%,rgba(143,199,189,.42),transparent 70%),
+    radial-gradient(760px 360px at 6% 110%,rgba(224,140,90,.22),transparent 68%),
+    linear-gradient(160deg,#eef6f4,#f8fbfa 60%,#eef4f8);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;align-items:center;
+  padding:clamp(2rem,5vw,4rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(31,79,74,.10);color:var(--brand);
+  border:1px solid rgba(31,79,74,.18);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.22;margin:.9rem 0 .8rem;
+  letter-spacing:-.5px;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  background:linear-gradient(transparent 62%,rgba(224,140,90,.42) 62%);
+  padding:0 .1em;
+}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,1.1vw,1.08rem);margin:0 0 1.4rem;max-width:46em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  padding:.72rem 1.3rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-2);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:rgba(31,79,74,.22)}
+.btn-ghost:hover{background:#fff;border-color:var(--brand-2);box-shadow:var(--shadow-sm)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--muted);padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line);
+}
+
+/* stats */
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.5rem 0 2.2rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.stat strong{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.35rem 0 .5rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0;font-size:.96rem}
+.kicker{font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+
+/* today update cards */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.93rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,125,116,.14);outline:none}
+.search-box::before{
+  content:"🔍";position:absolute;left:.7rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.65;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:rgba(47,125,116,.12);padding:.16rem .6rem;border-radius:999px;margin-bottom:.5rem;
+}
+.card h3{font-size:1.03rem;margin:0 0 .45rem;line-height:1.45}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem;flex:1}
+.card-foot{
+  display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;
+  border-top:1px dashed var(--line);padding-top:.75rem;font-size:.82rem;color:var(--muted);
+}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .68rem;font-size:.8rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.icon-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#8b4a1f}
+.icon-btn.liked{background:rgba(224,140,90,.18);border-color:var(--accent);color:#a8531f}
+.empty{
+  padding:2rem;text-align:center;color:var(--muted);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);display:none;
+}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:.48rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand-3),var(--accent-soft));
+}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.42rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:2.5px solid var(--brand-2);
+}
+.timeline h3{font-size:1rem;margin:0 0 .25rem}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700}
+.timeline p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* plan checklist */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.plan-panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow-sm);
+}
+.plan-panel h3{margin:0 0 .9rem;font-size:1.05rem}
+.checklist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.55rem}
+.checklist li{
+  display:flex;gap:.65rem;align-items:flex-start;font-size:.93rem;
+  background:#fafdfc;border:1px solid var(--line);border-radius:12px;padding:.62rem .8rem;
+  transition:background .2s,border-color .2s;
+}
+.checklist li.done{background:rgba(143,199,189,.16);border-color:var(--brand-3);color:var(--muted);text-decoration:line-through}
+.checklist input{accent-color:var(--brand-2);width:18px;height:18px;flex:0 0 auto;margin-top:.15rem;cursor:pointer}
+.progress{
+  height:9px;border-radius:999px;background:#e8f0ee;overflow:hidden;margin:1rem 0 .35rem;
+}
+.progress > i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brand-2),var(--accent));transition:width .35s ease}
+.progress-text{font-size:.84rem;color:var(--muted);margin:0}
+.quote{
+  border-left:4px solid var(--accent);background:#fff;border-radius:0 14px 14px 0;
+  padding:1rem 1.2rem;margin:1.2rem 0 0;font-size:.94rem;color:var(--ink-2);
+}
+.quote cite{display:block;margin-top:.5rem;font-size:.82rem;color:var(--muted);font-style:normal}
+
+/* stories */
+.story-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.story{
+  display:grid;grid-template-columns:120px 1fr;gap:1rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;
+  transition:box-shadow .2s,border-color .2s,transform .2s;
+}
+.story:hover{box-shadow:var(--shadow);border-color:var(--brand-3);transform:translateY(-3px)}
+.story img{width:120px;height:120px;object-fit:cover;border-radius:12px}
+.story h3{font-size:.98rem;margin:.1rem 0 .3rem}
+.story p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fbfa}
+.faq-q .arrow{color:var(--brand-2);transition:transform .25s;font-size:.85rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* contact */
+.contact-band{
+  background:linear-gradient(140deg,var(--brand),#173a36 70%);
+  color:#e7f2f0;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.contact-band h2{color:#fff;margin:.2rem 0 .7rem;font-size:clamp(1.35rem,2.4vw,1.8rem)}
+.contact-band p{color:#c9e0dc;font-size:.94rem;margin:0 0 1.1rem}
+.contact-band .kicker{color:var(--accent-soft)}
+.contact-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.6rem;font-size:.92rem;color:#dbece9}
+.contact-list li{display:flex;gap:.6rem;align-items:flex-start}
+.contact-list b{color:#fff}
+
+.footer{
+  margin-top:clamp(2rem,5vw,3rem);border-top:1px solid var(--line);
+  background:#eef5f3;padding:2.2rem 0 1.4rem;font-size:.88rem;color:var(--muted);
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+.footer h4{font-size:.9rem;color:var(--ink);margin:0 0 .7rem}
+.footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.42rem}
+.footer a{color:var(--ink-2)}
+.footer a:hover{color:var(--brand-2)}
+.footer-bottom{
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.7rem;
+  border-top:1px solid var(--line);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;
+}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#173a36;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(18,32,30,.5);display:none;
+  place-items:center;padding:1.2rem;z-index:180;
+}
+.modal.show{display:grid}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-card h3{margin:.2rem 0 .6rem;font-size:1.1rem}
+.modal-card p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-close{margin-left:auto;display:block}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--brand-3);background:#fff;color:var(--brand);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow-sm);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .2s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .two-col{grid-template-columns:1fr;gap:1.4rem}
+  .contact-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;margin:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 14px 28px rgba(31,79,74,.12);
+  }
+  .site-nav.open{max-height:420px}
+  .site-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem}
+  .site-nav a{padding:.6rem .7rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .card-grid{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr}
+  .story{grid-template-columns:88px 1fr}
+  .story img{width:88px;height:88px}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="海角妈妈计划 首页">
+      <span class="logo-mark" aria-hidden="true">母</span>海角妈妈计划
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#today">今日更新</a></li>
+        <li><a href="#plan">计划自检</a></li>
+        <li><a href="#timeline">更新动态</a></li>
+        <li><a href="#stories">妈妈故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">2026年12月3日 · 今日已更新</span>
+        <h1>海角妈妈计划<em>今日更新</em>：把每天的小目标落到实处</h1>
+        <p class="lead">海角妈妈计划以每日计划记录为主线，把家务分工、亲子陪伴、自我充电与阶段性复盘拆成可执行的清单。今日更新同步了 12 条社区任务、4 段示例时间安排和 1 份周末调整建议，方便妈妈们照着自己的节奏取用，而不必被统一的模板推着走。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#today">查看今日更新内容</a>
+          <a class="btn btn-ghost" href="#plan">打开计划自检清单</a>
+        </div>
+        <p style="font-size:.86rem;color:var(--muted);margin:0">本页内容每日滚动整理，示例数据仅用于说明计划推进方式。</p>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1543342384-1f1350e27861?auto=format&fit=crop&w=900&q=70" alt="妈妈在清晨的窗前整理海角妈妈计划今日更新清单与笔记" loading="eager" width="900" height="675">
+        <figcaption>清晨十分钟梳理当日计划，是海角妈妈计划今日更新的固定动作。</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats-grid">
+        <div class="stat"><strong>12</strong><span>今日更新任务条目</span></div>
+        <div class="stat"><strong>4</strong><span>新增示例时间安排</span></div>
+        <div class="stat"><strong>2,860</strong><span>本周参与打卡人数</span></div>
+        <div class="stat"><strong>96%</strong><span>完成任务后的正向反馈</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="today">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Today Update</span>
+        <h2>海角妈妈计划今日更新有哪些内容</h2>
+        <p>今日更新按“早间准备、午间缓冲、晚间收尾”三段推进，每条任务都标注了预计用时与适用场景。你可以用下方搜索框和标签筛选，快速找到和自己当天状态匹配的一条。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="cardSearch" style="position:absolute;left:-9999px">搜索今日更新</label>
+          <input id="cardSearch" type="search" placeholder="搜索任务，如 家务、阅读、复盘…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="家庭">家庭协作</button>
+          <button class="chip" data-filter="自我">自我成长</button>
+          <button class="chip" data-filter="亲子">亲子陪伴</button>
+          <button class="chip" data-filter="复盘">阶段复盘</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tag="家庭" data-keywords="家务 分工 厨房 清洁 日程 早间">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=70" alt="妈妈在厨房按海角妈妈计划今日更新整理家务分工清单" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">家庭协作</span>
+            <h3>晨间分工表：把家务排进 25 分钟</h3>
+            <p>今日更新提供了一张三人家务轮值表，把洗碗、收衣、整理玄关拆成十分钟以内的小块。关键是先排出顺序，再谈速度，避免所有人同时挤在厨房。配合冰箱贴即可执行。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-likes="86" aria-pressed="false">♡ <span class="num">86</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <span>约 25 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="自我" data-keywords="阅读 专注 十五分钟 成长 笔记">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="妈妈在读书记录本上写下海角妈妈计划今日更新的学习目标" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">自我成长</span>
+            <h3>十五分钟阅读角：不被打断的一段</h3>
+            <p>今日更新提醒，把阅读安排在孩子午睡后而不是夜里。十五分钟足够读完一节，重点是提前把手机放远。读后写一句摘要，比读完十页却不留痕迹更有价值。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-likes="134" aria-pressed="false">♡ <span class="num">134</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <span>约 15 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="亲子" data-keywords="亲子 散步 聊天 户外 情绪">
+          <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=700&q=70" alt="妈妈和孩子在小区步道散步并聊起当天的计划安排" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">亲子陪伴</span>
+            <h3>傍晚散步二十分钟：只聊一件事</h3>
+            <p>今日更新建议散步时只问孩子一个问题，比如“今天最开心的一刻是什么”。不追问、不评价，走完就算完成。这条任务的完成标准不是聊了多少，而是有没有认真听完。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-likes="97" aria-pressed="false">♡ <span class="num">97</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <span>约 20 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="复盘" data-keywords="复盘 周计划 记录 调整 目标">
+          <img src="https://images.unsplash.com/photo-1517971129774-8a2b38fa128e?auto=format&fit=crop&w=700&q=70" alt="笔记本上记录着海角妈妈计划今日更新中的周复盘要点" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">阶段复盘</span>
+            <h3>三问复盘：做了什么、卡在哪、改什么</h3>
+            <p>今日更新给出三行复写法：今天完成了一件什么事，卡住的原因是什么，明天只改哪一处。三条写完不超过五分钟，但它能把散乱的计划收回轨道，也方便周末统一回看。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-likes="71" aria-pressed="false">♡ <span class="num">71</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <span>约 5 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家庭" data-keywords="采购 清单 一周 食材 家庭">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&q=70" alt="家庭一周食材采购清单摆放整齐便于按计划采购" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">家庭协作</span>
+            <h3>一周食材清单：先清冰箱再下单</h3>
+            <p>今日更新补充了采购环节的次序：先看冷藏室剩余，再列清单，最后按区域下单。这样能减少重复购买，也让家庭开支更清楚。清单可截图保存，按周重复使用。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-likes="58" aria-pressed="false">♡ <span class="num">58</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <span>约 12 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="自我" data-keywords="休息 睡眠 情绪 缓冲 放空">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=700&q=70" alt="妈妈在午后沙发上安静休息完成计划中的缓冲时段" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">自我成长</span>
+            <h3>午间十分钟放空：什么都不做也算完成</h3>
+            <p>今日更新特别保留了一条“空白任务”。午间闭眼十分钟，不刷手机、不整理家务。这条任务的用意是承认休息本身也是计划的一部分，连续执行三天后多数参与者反馈情绪更稳。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-likes="152" aria-pressed="false">♡ <span class="num">152</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <span>约 10 分钟</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty" id="emptyTip">没有找到匹配的今日更新任务，试试换个关键词或清空筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="plan" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Self Check</span>
+        <h2>今日计划自检清单</h2>
+        <p>海角妈妈计划今日更新的核心，是让计划可检查、可回看。下面这份清单可以直接在页面上勾选，进度条会实时变化，方便你判断今天是否已经推进到位。</p>
+      </div>
+      <div class="two-col">
+        <div class="plan-panel">
+          <h3>☑ 今日待核对事项</h3>
+          <ul class="checklist" id="checklist">
+            <li><input type="checkbox" id="c1"><label for="c1">早晨花十分钟确认今日三件必须做的事</label></li>
+            <li><input type="checkbox" id="c2"><label for="c2">把家务按顺序分给家庭成员，并确认时间窗口</label></li>
+            <li><input type="checkbox" id="c3"><label for="c3">保留一段不被打断的十五分钟自我时间</label></li>
+            <li><input type="checkbox" id="c4"><label for="c4">与孩子完成一件不赶时间的小事</label></li>
+            <li><input type="checkbox" id="c5"><label for="c5">晚间写下三问复盘，只改一处</label></li>
+            <li><input type="checkbox" id="c6"><label for="c6">把明日的首要事项提前写在显眼位置</label></li>
+          </ul>
+          <div class="progress" role="progressbar" aria-label="今日自检完成度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar"><i></i></div>
+          <p class="progress-text" id="progressText">已完成 0 / 6 项</p>
+        </div>
+        <div>
+          <h3 style="margin-top:0;font-size:1.05rem">为什么清单比口号更有用</h3>
+          <p style="color:var(--ink-2);font-size:.94rem">很多妈妈并不缺少意愿，缺的是一个能落地的切口。海角妈妈计划把每天要做的事压缩成六条可判断真假的陈述句：做了就是做了，没做就是没做，不需要额外解释。这样的自检方式在连续执行两周后，通常能让参与者更清楚自己的时间去了哪里。</p>
+          <p style="color:var(--ink-2);font-size:.94rem">今日更新还强调，清单不应该变成新的负担。如果某天只完成两项，也照实勾选，不必补记。计划的价值来自长期可比对，而不是某一天的满分。把完成率看作趋势而不是评价，是这个计划能持续下去的关键。</p>
+          <blockquote class="quote">
+            “我不再追求一天做完所有事，只想知道今天有没有把那件最重要的事往前推了一点。”
+            <cite>—— 计划参与者，连续记录第 41 天</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Updates</span>
+        <h2>海角妈妈计划更新动态</h2>
+        <p>从今日更新往回看，计划的调整大多来自参与者的实际反馈。以下几条记录了近期版本变化与改动原因。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>今日更新：新增午间缓冲任务</h3>
+          <p>把原本属于“空白”的时间正式写进清单，并给出十分钟的最低执行标准，减少参与者对休息的负担感。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>家务轮值表调整为三区块结构</h3>
+          <p>原版按房间划分，实际操作中容易出现重复劳动。改版后按时间窗口划分，配合十分钟颗粒度，协作更顺畅。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>复盘模板精简为三行</h3>
+          <p>参与者反馈长模板坚持困难，更新版压缩为三个问题，书写时间控制在五分钟内，保留可回看性。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>亲子散步任务增加“只聊一件事”原则</h3>
+          <p>避免散步变成连续的提问现场，把交流质量而非数量作为完成标准，今日更新的这条改动反馈最好。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="stories" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Community</span>
+        <h2>妈妈们的记录片段</h2>
+        <p>以下片段来自社区成员的公开记录，涉及具体的执行细节。它们不构成统一标准，但能说明这份计划在不同家庭里的样子。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=70" alt="参与海角妈妈计划的妈妈在书桌前记录当日进度" loading="lazy" width="300" height="300">
+          <div>
+            <h3>林女士：把家务提前到早上</h3>
+            <p>以前家务总是拖到晚上，孩子睡了才收拾，越收拾越累。按今日更新的顺序改成早上二十五分钟后，晚上反而空出一整段安静时间。</p>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="家庭成员一起核对每周家务分工表与日程安排" loading="lazy" width="300" height="300">
+          <div>
+            <h3>周先生：轮值表让分工变清楚</h3>
+            <p>家里以前靠临场分配，容易起争执。用三区块的轮值表之后，谁负责哪一段一目了然，周末复盘也顺畅多了。</p>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=300&q=70" alt="妈妈在公园长椅上写下三行复盘记录" loading="lazy" width="300" height="300">
+          <div>
+            <h3>陈女士：三行复盘坚持了两个月</h3>
+            <p>最开始觉得五分钟复盘没意义，写满两个月再翻回去看，才发现自己反复卡在同一个环节，调整起来也更有依据。</p>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=300&q=70" alt="妈妈在傍晚陪孩子散步，完成今日更新中的亲子任务" loading="lazy" width="300" height="300">
+          <div>
+            <h3>苏女士：散步时学会闭嘴</h3>
+            <p>“只聊一件事”这条一改，散步气氛就变了。不再追着问成绩和作业，孩子反而主动讲起学校里的事。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于今日更新的常见问题</h2>
+        <p>以下问题整理自社区提问，内容与海角妈妈计划今日更新的使用方式直接相关。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">今日更新每天几点发布？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>通常在每天早上八点前完成整理，内容包括当日任务条目、示例时间安排与一条调整建议。若遇节假日会合并发布，并在时间线中标注说明，方便回看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有完成清单是不是说明计划失败？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不是。清单的作用是让时间去向变得可见，而不是打分。连续记录两周后，完成率趋于平稳即可，某一天的缺口不必补记，也不影响整体判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一家人的时间不同，怎么共用一份计划？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>今日更新中的家庭协作类任务按时间窗口而非房间划分，参与者可以各自认领一段。共同部分集中在早晚两个节点，其余时段互不干扰即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子年龄不同，亲子任务需要调整吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>需要。散步、共读、一起浇花等形式都可以，关键是保持“不赶时间”的前提。学龄前的孩子更适合短距离的活动，学龄后可以加入一点共同决策的内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">今日更新的内容可以分享给其他妈妈吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。每张任务卡片底部提供复制链接，复制后会给出提示。分享时建议同时说明自己的执行经验，比单纯转发清单更有参考价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">计划需要配合哪些工具？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>一支笔、一个本子和一个能被看见的位置就够了。很多人把本周清单贴在冰箱门或书桌旁，这个可见性比工具本身更重要。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="contact-band">
+        <div>
+          <span class="kicker">Join</span>
+          <h2>加入海角妈妈计划，从今天的更新开始</h2>
+          <p>无需注册，先从上面那份自检清单开始勾选。想参与社区记录、接收每日更新提醒，可以通过以下入口留下信息。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+            <button class="btn btn-primary" id="copyLink" style="background:var(--accent);color:#3b1f0c">复制本页链接</button>
+            <button class="btn btn-ghost" id="openSubmit" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)">提交你的记录</button>
+          </div>
+        </div>
+        <ul class="contact-list">
+          <li><span aria-hidden="true">◆</span><span><b>更新时间：</b>每日 08:00 前发布当日条目</span></li>
+          <li><span aria-hidden="true">◆</span><span><b>参与方式：</b>自检清单勾选 + 三行复盘记录</span></li>
+          <li><span aria-hidden="true">◆</span><span><b>社区入口：</b>每周三开放一次话题讨论</span></li>
+          <li><span aria-hidden="true">◆</span><span><b>反馈渠道：</b>页面底部提供问题提交入口</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>海角妈妈计划</h4>
+        <p style="margin:0 0 .8rem">以每日更新为节奏的成长型计划社区，强调可执行、可回看、可长期坚持。海角妈妈计划今日更新的内容是参与者每天的起点，而非终点。</p>
+        <p style="margin:0;font-size:.84rem">关键词：海角妈妈计划今日更新 · 每日计划记录 · 妈妈成长社区</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#today">今日更新内容</a></li>
+          <li><a href="#plan">计划自检清单</a></li>
+          <li><a href="#timeline">更新动态</a></li>
+          <li><a href="#stories">妈妈故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#plan">如何勾选清单</a></li>
+          <li><a href="#join">提交记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>保持关注</h4>
+        <ul>
+          <li><a href="#timeline">每周更新摘要</a></li>
+          <li><a href="#stories">参与者记录</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角妈妈计划 · 内容每日滚动整理</span>
+      <span>本页文字与配图用于展示计划记录方式</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-card">
+    <button class="icon-btn modal-close" id="closeSubmit" aria-label="关闭弹窗">✕</button>
+    <h3 id="submitTitle">提交你的今日记录</h3>
+    <p>留下你今天的执行片段，我们会整理后在社区片段中展示。提交后可在页面看到确认提示。</p>
+    <label for="submitText" style="font-size:.86rem;color:var(--muted)">记录内容</label>
+    <textarea id="submitText" rows="4" style="width:100%;margin:.35rem 0 1rem;padding:.7rem .8rem;border:1px solid var(--line);border-radius:12px;font:inherit;resize:vertical" placeholder="例如：今天按清单完成了三项，孩子散步时主动讲了学校的事…"></textarea>
+    <button class="btn btn-primary" id="sendSubmit">提交记录</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* search & filter */
+  var searchInput = document.getElementById('cardSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var matchTag = activeFilter === 'all' || tag === activeFilter;
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* like & save */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      numEl.textContent = on ? base + 1 : base;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.firstChild.nodeValue = on ? '♥ ' : '♡ ';
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      toast(on ? '已加入收藏，可在下次打开时回看' : '已取消收藏');
+    });
+  });
+
+  /* checklist progress */
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('#checklist input[type="checkbox"]'));
+  var bar = document.querySelector('#progressBar > i');
+  var progressBar = document.getElementById('progressBar');
+  var progressText = document.getElementById('progressText');
+  function updateProgress(){
+    var done = boxes.filter(function(b){ return b.checked; }).length;
+    var pct = Math.round(done / boxes.length * 100);
+    bar.style.width = pct + '%';
+    progressBar.setAttribute('aria-valuenow', pct);
+    progressText.textContent = '已完成 ' + done + ' / ' + boxes.length + ' 项';
+    boxes.forEach(function(b){
+      b.parentElement.classList.toggle('done', b.checked);
+    });
+  }
+  boxes.forEach(function(b){ b.addEventListener('change', updateProgress); });
+  updateProgress();
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可以分享给其他妈妈'); })
+      .catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('链接已复制，可以分享给其他妈妈'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* submit modal */
+  var modal = document.getElementById('submitModal');
+  function openModal(){ modal.classList.add('show'); document.body.style.overflow='hidden'; }
+  function closeModal(){ modal.classList.remove('show'); document.body.style.overflow=''; }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var text = document.getElementById('submitText').value.trim();
+    if(!text){ toast('请先写下你的记录内容'); return; }
+    document.getElementById('submitText').value = '';
+    closeModal();
+    toast('记录已提交，感谢分享你的执行片段');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* back to top & active nav */
+  var toTop = document.getElementById('toTop');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function onScroll(){
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    toTop.classList.toggle('show', y > 420);
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.getBoundingClientRect().top <= 140) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.setAttribute('aria-current', i === current ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>
